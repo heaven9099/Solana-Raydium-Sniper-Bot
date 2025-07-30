@@ -1,6 +1,6 @@
 # Solana GRPC Ultra-Fast raydium sniper bot
 
-This is a unmaintained and dirty PoC of using GRPC to detect newly launched tokens on Raydium and snipe them with the goal of being the first buy. Please feel free to use this in your own code. 
+This sniper bot is a unmaintained and dirty PoC of using GRPC to detect newly launched tokens on Raydium and snipe them with the goal of being the first buy. Please feel free to use this in your own code. 
 
 This bot buy tokens which only specific poolsize set on .env file and sell at specific pool size.
 By default, this bot buy tokens whose mint address ends with 'pump' and has poolsize between 170 and 200 sol because such tokens are very safe and profitable.
